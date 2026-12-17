@@ -1,6 +1,7 @@
 <h2 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="heading-dark.png"><img src="heading-light.png" width="537" alt="I teach robots how to get unlost."></picture></h2>
 
-<p align="justify">I'm a robotics software engineer in New Delhi. I write <picture><source media="(prefers-color-scheme: dark)" srcset="ros-dark.png"><img align="middle" src="ros-light.png" width="48" alt="ROS 2"></picture> software for mobile robots. At <picture><source media="(prefers-color-scheme: dark)" srcset="drdo-dark.png"><img align="middle" src="drdo-light.png" width="48" alt="DRDO"></picture>, I built an Android app to control a six-joint robotic arm.</p>
+
+<p align="justify">I'm a robotics software engineer in New Delhi. I write <picture><source media="(prefers-color-scheme: dark)" srcset="ros-dark.png"><img align="middle" src="ros-light.png" width="48" alt="ROS 2"></picture> software for mobile robots. At <picture><source media="(prefers-color-scheme: dark)" srcset="drdo-dark.png"><img align="middle" src="drdo-light.png" width="48" alt="DRDO"></picture>, I built  a six-joint robotic arm and its android app.</p>
 
 <p align="justify">My warehouse robot, <a href="https://github.com/sheelscripts/my_robot"><picture><source media="(prefers-color-scheme: dark)" srcset="rovexa-dark.png"><img align="middle" src="rovexa-light.png" width="58" alt="Rovexa"></picture></a>, checks its surroundings against a map in eight directions. After five failed checks, it stops. Once it finds its bearings, it plans a new route to the same destination.</p>
 
