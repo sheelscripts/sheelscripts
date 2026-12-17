@@ -6,7 +6,12 @@ My warehouse robot, [rovexa](https://github.com/sheelscripts/my_robot), checks i
 
 [![Illustration of Rovexa navigating warehouse aisles](navigation.gif)](https://github.com/sheelscripts/my_robot)
 
-At **Addverb**, I traced a robot's false obstacle alerts to LiDAR reflections from its own antenna.
+<details>
+<summary>At <strong>Addverb</strong>, a robot kept reporting a blocked path. Can you guess what it saw?</summary>
+
+Its own antenna. I traced the false obstacle alerts to LiDAR reflections bouncing off it.
+
+</details>
 
 I also built [aeronyx](https://github.com/sheelscripts/aeronyx) to forecast Delhi's air quality and [cureva](https://github.com/sheelscripts/cureva) to turn Hindi and Hinglish dictation into clinical notes.
 
