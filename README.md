@@ -1,19 +1,17 @@
-<h2 align="center">I teach robots how to get unlost.</h2>
-<p align="center"><strong>Robotics Software Engineer</strong> · New Delhi, India</p>
+<h2 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="heading-dark.png"><img src="heading-light.png" width="537" alt="I teach robots how to get unlost."></picture></h2>
 
-<p align="justify">At Addverb, I tracked down the obstacle a robot kept seeing. It was its own antenna reflecting the LiDAR beam. At DRDO, I built an Android app to control a six-joint robotic arm.</p>
+<p align="justify">I'm a robotics software engineer in New Delhi. I write <picture><source media="(prefers-color-scheme: dark)" srcset="ros-dark.png"><img align="absmiddle" src="ros-light.png" width="48" alt="ROS 2"></picture> software for mobile robots. At <picture><source media="(prefers-color-scheme: dark)" srcset="drdo-dark.png"><img align="absmiddle" src="drdo-light.png" width="48" alt="DRDO"></picture>, I built an Android app to control a six-joint robotic arm.</p>
 
-<p align="justify">I built <a href="https://github.com/sheelscripts/my_robot"><strong>Rovexa</strong></a> to give a warehouse robot a way to recover when it gets lost. It stops, works out where it is and plans a fresh route to the original delivery point.</p>
+<p align="justify">My warehouse robot, <a href="https://github.com/sheelscripts/my_robot"><picture><source media="(prefers-color-scheme: dark)" srcset="rovexa-dark.png"><img align="absmiddle" src="rovexa-light.png" width="58" alt="Rovexa"></picture></a>, checks its surroundings against a map in eight directions. After five failed checks, it stops. Once it finds its bearings, it plans a new route to the same destination.</p>
 
-[![Illustration of a mobile robot navigating warehouse aisles](navigation.gif)](https://github.com/sheelscripts/my_robot)
+[![Illustration of Rovexa navigating warehouse aisles](navigation.gif)](https://github.com/sheelscripts/my_robot)
 
-<p align="center"><code>C++</code> <code>Python</code> <code>ROS 2 Jazzy</code> <code>Nav2</code> <code>AMCL</code> <code>Gazebo</code></p>
+<details>
+<summary>At <picture><source media="(prefers-color-scheme: dark)" srcset="addverb-dark.png"><img align="absmiddle" src="addverb-light.png" width="65" alt="Addverb"></picture>, a robot kept reporting a blocked path. Can you guess what it saw?</summary>
 
-<p align="center"><a href="https://github.com/sheelscripts/aeronyx">AeroNyx</a> · Delhi air quality forecasts &nbsp; | &nbsp; <a href="https://github.com/sheelscripts/cureva">Cureva</a> · Hindi and Hinglish clinical dictation</p>
+<p align="justify">Its own antenna. I traced the false alarms to LiDAR beams bouncing off it.</p>
+</details>
 
-<p align="center">
-  <a href="https://sheelscripts.dev">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/sheelscripts">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:sheelscripts@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://x.com/sheelscripts">X</a>
-</p>
+<p align="justify">I also built <a href="https://github.com/sheelscripts/aeronyx">AeroNyx</a> to forecast Delhi's air quality and <a href="https://github.com/sheelscripts/cureva">Cureva</a> to turn Hindi and Hinglish dictation into clinical notes.</p>
+
+<p align="justify">You can see more of my work at <a href="https://sheelscripts.dev">sheelscripts.dev</a>. I'm <code>@sheelscripts</code> on all socials.</p>
