@@ -1,6 +1,13 @@
-<p><img align="middle" src="type/heading.svg" alt="I teach robots how to get unlost."></p><p><img align="middle" src="type/intro.svg" alt="I'm a robotics software engineer in New Delhi."> <img align="middle" src="type/ros.svg" alt="I write ROS 2 software for mobile robots."><br>
-<img align="middle" src="type/drdo.svg" alt="At DRDO, I built a six-joint robotic arm"> <img align="middle" src="type/android.svg" alt="and its Android control app."></p><p><a href="https://github.com/sheelscripts/my_robot"><img align="middle" src="type/rovexa.svg" alt="Rovexa"></a> <img align="middle" src="type/robot.svg" alt="is my warehouse robot."> <img align="middle" src="type/map.svg" alt="It checks its map in eight directions."><br>
-<img align="middle" src="type/stop.svg" alt="After five failed checks, it stops."> <img align="middle" src="type/route.svg" alt="Once it finds its bearings, it replans the route."></p><p><a href="https://github.com/sheelscripts/my_robot"><img src="navigation.gif" alt="Rovexa navigating warehouse aisles"></a></p><details>
-<summary><img align="middle" src="type/addverb.svg" alt="At Addverb, a robot kept reporting a blocked path."> <img align="middle" src="type/question.svg" alt="Can you guess what it saw?"></summary>
-<p><img align="middle" src="type/answer.svg" alt="Its own antenna."> <img align="middle" src="type/lidar.svg" alt="I traced the false alarms to LiDAR reflections."></p>
-</details><p><a href="https://github.com/sheelscripts/aeronyx"><img align="middle" src="type/aero.svg" alt="AeroNyx"></a> <img align="middle" src="type/air.svg" alt="forecasts Delhi's air quality."> <a href="https://github.com/sheelscripts/cureva"><img align="middle" src="type/cure.svg" alt="Cureva"></a> <img align="middle" src="type/notes.svg" alt="turns Hindi and Hinglish dictation into clinical notes."></p><p><img align="middle" src="type/more.svg" alt="You can see more of my work at"> <a href="https://sheelscripts.dev"><img align="middle" src="type/site.svg" alt="sheelscripts.dev."></a> <img align="middle" src="type/social.svg" alt="I'm @sheelscripts on all socials."></p>
+## I teach robots how to get $\color{#DE914F}{\textsf{\textbf{unlost.}}}$
+
+I'm a robotics software engineer in New Delhi. I write **ROS 2** software for mobile robots. At **DRDO**, I built a six-joint robotic arm and its Android control app.
+
+My warehouse robot, [rovexa](https://github.com/sheelscripts/my_robot), checks its surroundings against a map in eight directions. After five failed checks, it stops. Once it finds its bearings, it plans a new route to the same destination.
+
+[![Illustration of Rovexa navigating warehouse aisles](navigation.gif)](https://github.com/sheelscripts/my_robot)
+
+At **Addverb**, I traced a robot's false obstacle alerts to LiDAR reflections from its own antenna.
+
+I also built [aeronyx](https://github.com/sheelscripts/aeronyx) to forecast Delhi's air quality and [cureva](https://github.com/sheelscripts/cureva) to turn Hindi and Hinglish dictation into clinical notes.
+
+You can see more of my work at [sheelscripts.dev](https://sheelscripts.dev). I'm `@sheelscripts` on all socials.
