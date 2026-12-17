@@ -1,4 +1,4 @@
-## I teach robots how to get $\color{#DE914F}{\textsf{\textbf{unlost.}}}$
+## I teach robots how to get $\color{#DE914F}{\boldsymbol{\mathsf{unlost.}}}$
 
 I'm a robotics software engineer in New Delhi. I write **ROS 2** software for mobile robots. At **DRDO**, I built a six-joint robotic arm and its Android control app.
 
