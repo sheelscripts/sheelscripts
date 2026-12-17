@@ -1,4 +1,4 @@
-<h2 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="heading-dark.png"><img src="heading-light.png" width="537" alt="I teach robots how to get unlost."></picture></h2>
+<h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="heading-dark.png"><img src="heading-light.png" width="537" alt="I teach robots how to get unlost."></picture></h3>
 
 
 <p align="justify">I'm a robotics software engineer in New Delhi. I write <picture><source media="(prefers-color-scheme: dark)" srcset="ros-dark.png"><img align="middle" src="ros-light.png" width="48" alt="ROS 2"></picture> software for mobile robots. At <picture><source media="(prefers-color-scheme: dark)" srcset="drdo-dark.png"><img align="middle" src="drdo-light.png" width="48" alt="DRDO"></picture>, I built  a six-joint robotic arm and its android app.</p>
